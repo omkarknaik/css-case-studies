@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Product Thumbnail Gallery</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+.container {
+    width: 700px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: whitesmoke;
+    border: 1px dotted gray;
+}
+
+h2 {
+    text-align: center;
+    color: darkslategray;
+}
+
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+li img {
+    width: 95px;
+    height: 95px;
+    border: 2px solid lightgray;
+    border-radius: 8px;
+    display: block;
+}
+
+li img:hover {
+    border-color: dodgerblue;
+    transform: scale(1.15);
+}
+</style>
+</head>
+<body>
+<div class="container">
+    <h2>Product Thumbnail Gallery</h2>
+    <ul>
+        <li><img src="https://placehold.co/150x150/cccccc/999999?text=150+x+150" alt="Product 1"></li>
+        <li><img src="https://placehold.co/150x150/cccccc/999999?text=150+x+150" alt="Product 2"></li>
+        <li><img src="https://placehold.co/150x150/cccccc/999999?text=150+x+150" alt="Product 3"></li>
+        <li><img src="https://placehold.co/150x150/cccccc/999999?text=150+x+150" alt="Product 4"></li>
+        <li><img src="https://placehold.co/150x150/cccccc/999999?text=150+x+150" alt="Product 5"></li>
+        <li><img src="https://placehold.co/150x150/cccccc/999999?text=150+x+150" alt="Product 6"></li>
+    </ul>
+</div>
+</body>
+</html>

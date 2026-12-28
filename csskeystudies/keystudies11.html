@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bluebenz Academy</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color:whitesmoke;
+        }
+
+        /* Main Card Container */
+        .container {
+            width: 80%;
+            margin: auto;
+        }
+
+        /* Advertisement Card */
+        .card {
+            display: flex;
+            flex-direction: row;
+            background-color: white;
+            border: 1px solid whitesmoke;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px black;
+        }
+
+        /* Promotional Image */
+        .card img {
+            width: 32%;
+            height: 300px;
+            object-fit: cover;
+            background-color: grey;
+        }
+
+        /* Card Content */
+        .card-content {
+            padding: 25px;
+            flex: 1;
+        }
+
+        /* Heading */
+        .card-content h2 {
+            font-size: 24px;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+
+        /* Description */
+        .card-content p {
+            font-size: 16px;
+            color: gray;
+            line-height: 1.5;
+        }
+
+        /* Button */
+        .card-content button {
+            background-color: blue;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .card-content button:hover {
+            background-color: blue;
+        }
+
+        /* Tablet Screen */
+        @media (min-width: 601px) and (max-width: 1024px) {
+
+            .container {
+                width: 90%;
+            }
+
+            .card img {
+                width: 35%;
+            }
+
+            .card-content {
+                padding: 15px;
+            }
+
+            .card-content h2 {
+                font-size: 20px;
+            }
+
+            .card-content p {
+                font-size: 14px;
+            }
+        }
+
+        /* Mobile Screen */
+        @media (max-width: 600px) {
+
+            .container {
+                width: 95%;
+            }
+
+            .card {
+                flex-direction: column;
+            }
+
+            .card img {
+                width: 100%;
+                height: 250px;
+            }
+
+            .card-content {
+                padding: 15px;
+            }
+
+            .card-content h2 {
+                font-size: 18px;
+            }
+
+            .card-content p {
+                font-size: 13px;
+            }
+
+            .card-content button {
+                width: 100%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="card">
+
+            <!-- Promotional Image -->
+            <img src="https://placehold.co/400x300/cccccc/999999?text=400+x+300"
+                 alt="Full Stack Development Course">
+
+            <!-- Card Content -->
+            <div class="card-content">
+
+                <h2>Become a Full Stack Developer</h2>
+
+                <p>
+                    Learn to build web applications from scratch
+                    with Codepower Academy's comprehensive
+                    Full Stack Development course.
+                    Limited seats available!
+                </p>
+
+                <button>Learn More</button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

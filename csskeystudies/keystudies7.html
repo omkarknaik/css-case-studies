@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Catalog</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: white;
+        }
+
+        /* Main Card Container */
+        .card-container {
+            width: 80%;
+            margin: 10px auto;
+            padding: 10px;
+            border: 3px dotted lightgray;
+            background-color: #f8f8f8;
+        }
+
+        /* Main Heading */
+        h1 {
+            text-align: center;
+            font-size: 28px;
+            margin: 0 0 35px;
+        }
+
+        /* Cards Layout */
+        .cards {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        /* Individual Card */
+        .card {
+            
+            background-color: white;
+            padding: 12px;
+            margin-bottom: 12px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px black;
+        }
+
+        /* Product Image */
+        .product-image {
+            width: 100%;
+            height: 217px;
+            background-color: grey;
+            border-radius: 8px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: grey;
+            font-size: 30px;
+            margin-bottom: 12px;
+        }
+
+        /* Product Name */
+        h3 {
+            font-size: 16px;
+            margin: 10px 0;
+        }
+
+        /* Product Price */
+        p {
+            font-size: 12px;
+            color: #555;
+            margin: 12px 0 22px;
+        }
+
+        /* Buy Button */
+        button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 9px 12px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 12px;
+        }
+
+        
+
+        /* Tablet Responsive */
+      
+
+        /* Mobile Responsive */
+        
+
+    </style>
+</head>
+
+<body>
+
+    <div class="card-container">
+
+        <h1>Product Catalog</h1>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="product-image">150 x 150</div>
+                <h3>Product 1</h3>
+                <p>Price: $29.99</p>
+                <button>Buy Now</button>
+            </div>
+
+            <div class="card">
+                <div class="product-image">150 x 150</div>
+                <h3>Product 2</h3>
+                <p>Price: $39.99</p>
+                <button>Buy Now</button>
+            </div>
+
+            <div class="card">
+                <div class="product-image">150 x 150</div>
+                <h3>Product 3</h3>
+                <p>Price: $49.99</p>
+                <button>Buy Now</button>
+            </div>
+
+            <div class="card">
+                <div class="product-image">150 x 150</div>
+                <h3>Product 4</h3>
+                <p>Price: $59.99</p>
+                <button>Buy Now</button>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

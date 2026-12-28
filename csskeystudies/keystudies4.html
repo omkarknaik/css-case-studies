@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .about {
+            border: 2px solid black;
+            
+           
+            padding: 10px;
+            margin: 20px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        h1::before {
+            content: "👋 ";
+        }
+
+        p.intro::after {
+            content: " 🌟";
+        }
+
+        p.intro::first-letter {
+
+            font-size: 40px;
+            font-weight: bold;
+            color: aqua;
+            margin-right: 5px;
+        }
+
+        p::first-line {
+            font-weight: bold;
+            text-decoration: underline;
+            color: #333333;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="about">
+
+        <h1>About Me</h1>
+
+        <p class="intro">
+            Welcome to my personal website. I am a passionate web developer,
+            eager to learn and create amazing projects.
+        </p>
+
+        <p>
+            Here, you can explore my work, skills, and interests.
+            Feel free to connect with me!
+        </p>
+
+    </div>
+
+</body>
+</html>

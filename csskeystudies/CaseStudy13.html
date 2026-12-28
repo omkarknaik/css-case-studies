@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Study 13</title>
+    <style>
+        body {
+      font-family: Arial, sans-serif;
+      background-color: white;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: grey;
+    }
+
+    .destinations {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: 30px auto;
+    }
+
+    .destination {
+      position: relative;
+      height: 250px;
+      border-radius: 10px;
+      overflow: hidden;
+
+      
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+   
+    .paris {
+      background-image: url("https://i.pinimg.com/736x/dd/98/69/dd9869bce337995e2a90d1bb8b6c2957.jpg");
+    }
+    .bali {
+      background-image: url("https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1200&q=80");
+    }
+    .kyoto {
+      background-image: url("https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1200&q=80");
+    }
+
+  
+    .overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background-color: rgba(0, 0, 0, 0.5);
+      color: white;
+      padding: 10px 12px;
+    }
+
+    .overlay h2 {
+      margin: 0 0 4px;
+      font-size: 24px;
+    }
+
+    .overlay p {
+      margin: 0;
+      font-size: 16px;
+    }
+    </style>
+</head>
+<body>
+     <h1>Explore Beautiful Destinations</h1>
+
+  <div class="destinations">
+    <div class="destination paris">
+      <div class="overlay">
+        <h2>Paris</h2>
+        <p>The City of Light and Love</p>
+      </div>
+    </div>
+
+    <div class="destination bali">
+      <div class="overlay">
+        <h2>Bali</h2>
+        <p>A Tropical Paradise</p>
+      </div>
+    </div>
+
+    <div class="destination kyoto">
+      <div class="overlay">
+        <h2>Kyoto</h2>
+        <p>Ancient Temples and Cherry Blossoms</p>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
